@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "createsteampack:gras_clumps"
+  },
+  "result": {
+    "id": "createsteampack:dried_gras_clumps"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

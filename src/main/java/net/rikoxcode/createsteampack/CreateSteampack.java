@@ -3,6 +3,7 @@ package net.rikoxcode.createsteampack;
 import net.rikoxcode.createsteampack.block.ModBlocks;
 import net.rikoxcode.createsteampack.block.entity.ModBlockEntities;
 import net.rikoxcode.createsteampack.client.renderer.SteampackLoaderRenderer;
+import net.rikoxcode.createsteampack.effect.ModEffects;
 import net.rikoxcode.createsteampack.item.ModCreativeModeTab;
 import net.rikoxcode.createsteampack.item.ModItems;
 import org.slf4j.Logger;
@@ -39,6 +40,7 @@ public class CreateSteampack {
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
         ModBlockEntities.register(modEventBus);
+        ModEffects.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
         modEventBus.addListener(this::addCreative);

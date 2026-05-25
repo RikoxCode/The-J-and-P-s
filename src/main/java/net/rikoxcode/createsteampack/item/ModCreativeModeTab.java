@@ -21,12 +21,16 @@ public class ModCreativeModeTab {
                         // items
                         output.accept(ModItems.RED_DIAMOND);
                         output.accept(ModItems.STEAMPACK);
+                        output.accept(ModItems.GRAS_SICKLE);
+                        output.accept(ModItems.GRAS_CLUMPS);
+                        output.accept(ModItems.DRIED_GRAS_CLUMPS);
 
                         // blocks
                         output.accept(ModBlocks.DEEPSLATE_RED_DIAMOND_ORE);
                         output.accept(ModBlocks.RED_DIAMOND_ORE);
                         output.accept(ModBlocks.RED_DIAMOND_BLOCK);
                         output.accept(ModBlocks.STEAMPACK_LOADER);
+                        output.accept(ModBlocks.GRAS_PLANT);
                     }))
                     .build());
 

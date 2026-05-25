@@ -15,5 +15,8 @@ public class ModItemModelProvider extends ItemModelProvider {
     protected void registerModels() {
         basicItem(ModItems.RED_DIAMOND.get());
         basicItem(ModItems.STEAMPACK.get());
+        basicItem(ModItems.GRAS_SICKLE.get());
+        basicItem(ModItems.GRAS_CLUMPS.get());
+        basicItem(ModItems.DRIED_GRAS_CLUMPS.get());
     }
 }

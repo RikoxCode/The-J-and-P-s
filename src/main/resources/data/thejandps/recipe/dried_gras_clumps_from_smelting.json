@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "thejandps:gras_clumps"
+  },
+  "result": {
+    "id": "thejandps:dried_gras_clumps"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

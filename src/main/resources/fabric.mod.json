@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "thejandps",
+  "version": "${version}",
+  "name": "The J and P's",
+  "description": "Adds a five-stage gras plant, harvesting tool, clumps, and blurryness food effect.",
+  "authors": [
+    "RikoxCode"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.rikoxcode.thejandps.TheJAndPsMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

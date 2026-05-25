@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "stage=0": { "model": "thejandps:block/gras_plant_stage_0" },
+    "stage=1": { "model": "thejandps:block/gras_plant_stage_1" },
+    "stage=2": { "model": "thejandps:block/gras_plant_stage_2" },
+    "stage=3": { "model": "thejandps:block/gras_plant_stage_3" },
+    "stage=4": { "model": "thejandps:block/gras_plant_stage_4" }
+  }
+}

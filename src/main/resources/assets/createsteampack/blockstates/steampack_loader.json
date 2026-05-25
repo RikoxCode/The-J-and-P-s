@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "createsteampack:block/steampack_loader"
+    }
+  }
+}

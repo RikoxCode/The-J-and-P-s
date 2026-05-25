@@ -1,0 +1,17 @@
+{
+  "creativetab.createsteampack.createsteampack_tab": "Create: Steampack",
+
+  "item.createsteampack.red_diamond": "Red Diamond",
+  "item.createsteampack.steampack": "Steampack",
+
+  "block.createsteampack.red_diamond_ore": "Red Diamond Ore",
+  "block.createsteampack.deepslate_red_diamond_ore": "Deepslate Red Diamond Ore",
+  "block.createsteampack.red_diamond_block": "Red Diamond Block",
+  "block.createsteampack.steampack_loader": "Steampack Loader",
+
+  "tooltip.createsteampack.steampack_charge": "Charge: %s / %s",
+
+  "screen.createsteampack.steampack_loader.water": "Water: %s mB",
+  "screen.createsteampack.steampack_loader.lava": "Lava: %s mB",
+  "screen.createsteampack.steampack_loader.su": "SU: %s / %s"
+}
